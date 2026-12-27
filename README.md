@@ -5,7 +5,7 @@
 
 <p align="center">
   <b>A free guitar and bass pedalboard simulator that runs in your browser.</b><br>
-  Build a board from 270+ pedals and 15+ amps, turn the real knobs and hear it before you buy.<br>
+  Build a board from 280+ pedals and 15+ amps, turn the real knobs and hear it before you buy.<br>
   No account, no download, no plugin.
 </p>
 
@@ -14,6 +14,13 @@
   &nbsp;·&nbsp; <a href="https://testthatpedal.com/en/pedals/">All pedals and amps</a>
   &nbsp;·&nbsp; <a href="https://testthatpedal.com/en/artists/">Artist rigs</a>
   &nbsp;·&nbsp; <a href="https://testthatpedal.com/en/compare/">Pedal comparisons</a>
+</p>
+
+<p align="center">
+  Follow: <a href="https://www.youtube.com/@testthatpedal">YouTube</a>
+  &nbsp;·&nbsp; <a href="https://www.tiktok.com/@testthatpedal">TikTok</a>
+  &nbsp;·&nbsp; <a href="https://www.instagram.com/testthatpedal/">Instagram</a>
+  &nbsp;·&nbsp; <a href="https://www.facebook.com/testthatpedal">Facebook</a>
 </p>
 
 ---
@@ -33,6 +40,7 @@
 - [Privacy](#privacy)
 - [How accurate is it?](#how-accurate-is-it)
 - [FAQ](#faq)
+- [Follow along](#follow-along)
 - [Feedback and contact](#feedback-and-contact)
 - [Credits and trademarks](#credits-and-trademarks)
 
@@ -48,12 +56,12 @@ It started as a one-person side project to answer a simple question: *"What woul
 
 | | |
 |---|---|
-| 🎛 **270+ pedals** | Overdrive, distortion, fuzz, compression, wah, chorus, phaser, flanger, tremolo, delay, reverb, octave, pitch, EQ, filters, bass preamps and more, from 80+ brands (Boss, MXR, EHX, Ibanez, Strymon, Darkglass, Tech 21, Walrus Audio and many others). |
+| 🎛 **280+ pedals** | Overdrive, distortion, fuzz, compression, wah, chorus, phaser, flanger, tremolo, delay, reverb, octave, pitch, EQ, filters, bass preamps and more, from 80+ brands (Boss, MXR, EHX, Ibanez, Strymon, Darkglass, Tech 21, Walrus Audio and many others). |
 | 🔊 **15+ amps** | 11 guitar amps (Fender Twin and Deluxe Reverb, Marshall Plexi and JCM800, Vox AC30, Hiwatt DR103, Mesa Dual Rectifier, Orange Rockerverb, Peavey 5150, Roland JC-120, '59 Bassman) and 5 bass amps (Ampeg SVT, Gallien-Krueger 800RB, Mesa D-180, Aguilar DB 750, Fender Bassman 800). |
 | 🎸 **Guitar and bass** | One switch changes the recordings, the chord player and the presets between guitar and bass. Bass-specific pedals and amps are marked. |
-| 🎤 **310+ artist rigs** | Load the documented pedalboard of players like David Gilmour, John Frusciante, Jimi Hendrix, Kevin Shields, Flea, Cliff Burton or Les Claypool, in signal order, each with its source. |
-| 👥 **89 band pages** | Every documented member of a band on one page, for example Metallica, Rush, Red Hot Chili Peppers or Radiohead. |
-| 🎼 **16 genre presets** | Blues, Classic Rock, Metal, Shoegaze, Funk, Jazz, Punk, Grunge, Prog and more, each with a guitar and a bass version. Bass presets come from real bassists' documented rigs. |
+| 🎤 **440+ artist rigs** | Load the documented pedalboard of players like David Gilmour, John Frusciante, Jimi Hendrix, Kevin Shields, Frank Iero, Wes Borland, Flea, Cliff Burton or Les Claypool, each with its source. |
+| 👥 **120+ band pages** | The documented members of a band on one page, for example Metallica, Rush, Red Hot Chili Peppers, Radiohead, KISS, Turnstile or My Chemical Romance. |
+| 🎼 **18 genre presets** | Blues, Classic Rock, Metal, Shoegaze, Funk, Jazz, Punk, Grunge, Prog, Doom, Death Metal and more, each with a guitar and a bass version. Bass presets come from real bassists' documented rigs. |
 | 🎯 **"Help me choose"** | Not sure where to start? Pick a kind of sound (clean, crunchy, heavy, fast, spacey) and an era, and get matching presets and players. |
 | ⇄ **A/B compare** | Switch between two pedals at matched volume, so the louder one doesn't win by default. A blind-test mode hides which is which until you pick. |
 | 🎵 **Chord player** | Major, minor and 7th chords, strum patterns, chord progressions per genre, loop and auto-strum. |
@@ -92,7 +100,8 @@ It started as a one-person side project to answer a simple question: *"What woul
 **Artist rigs are never guessed.**
 
 - Each documented rig comes from a **named source**: interviews and rig rundowns from magazines and makers (for example Premier Guitar, Guitar World, Guitar Player, MusicRadar, Mixdown, Boss), the player's own website or their guitar tech.
-- The source is shown on every artist page, along with the order of the pedals when the source states it.
+- The source is shown on every artist page. "In signal order" only appears when the source states the order; every other rig says the order is not confirmed.
+- When a rig is very large, some of its pedals start switched off, so it loads with a clear core tone. You can switch them on.
 - Players whose rigs are not documented get a clear notice, and any pedals shown for them are labelled as a **genre suggestion**, not their gear.
 - Players known to use **no pedals** are listed as such. Players who use a modeller or multi-effects unit get a page that says so, instead of a made-up chain of single pedals.
 - Rigs change over the years, so each one is a starting point, not a claim about every show.
@@ -114,7 +123,7 @@ Every page has a button that opens the pedal, rig or comparison on the board.
 
 ## Languages and countries
 
-The site is available in English, French, Spanish and German, in 10 country versions with local stores and currencies:
+The site is available in English, French, Spanish and German, with 10 country versions of the board that show local stores and currencies. Pedal, artist, band and genre pages exist once per language, and their store links still follow your country.
 
 🇺🇸 [English (US)](https://testthatpedal.com/en-us/) · 🇬🇧 [English (UK)](https://testthatpedal.com/en-gb/) · 🇨🇦 [English (Canada)](https://testthatpedal.com/en-ca/) · 🇦🇺 [English (Australia)](https://testthatpedal.com/en-au/) · 🌐 [English (International)](https://testthatpedal.com/en/)
 🇫🇷 [Français (France)](https://testthatpedal.com/fr-fr/) · 🇨🇦 [Français (Canada)](https://testthatpedal.com/fr-ca/) · 🇪🇸 [Español (España)](https://testthatpedal.com/es-es/) · 🇲🇽 [Español (México)](https://testthatpedal.com/es-mx/) · 🇩🇪 [Deutsch (Deutschland)](https://testthatpedal.com/de-de/)
@@ -150,6 +159,12 @@ Yes, please do. For artist rigs, a link to an interview or rig rundown that name
 
 **Who made it?**
 Test That Pedal is a one-person side project, built with a lot of help from AI tools. The rig research uses named sources only, and the pedal models are checked against manuals and specifications.
+
+## Follow along
+
+[YouTube](https://www.youtube.com/@testthatpedal) · [TikTok](https://www.tiktok.com/@testthatpedal) · [Instagram](https://www.instagram.com/testthatpedal/) · [Facebook](https://www.facebook.com/testthatpedal)
+
+What changed in each version is on the [releases page](../../releases).
 
 ## Feedback and contact
 
